@@ -39,3 +39,6 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Keep the reproducible dependency lock even when globally ignored
+!package-lock.json
