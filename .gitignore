@@ -42,3 +42,11 @@ yarn-error.*
 
 # Keep the reproducible dependency lock even when globally ignored
 !package-lock.json
+
+# local tooling and working notes (not part of the app)
+.claude/
+.cursor/
+.vscode/
+CLAUDE.md
+AGENTS.md
+docs/
